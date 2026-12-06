@@ -1,0 +1,26 @@
+# Virtual environments & Python cache
+mpvenv/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node / React build artifacts
+node_modules/
+dist/
+.vite/
+
+# Environment variables & OS files
+.env
+.env.local
+.DS_Store
+Thumbs.db
+
+# Large dataset archives & multi-GB CSVs
+*.tar
+*.tar.bz2
+*.npy
+all_events_*.csv
+sessions_labeled.json
+webapp/sample_test_data/http.csv
